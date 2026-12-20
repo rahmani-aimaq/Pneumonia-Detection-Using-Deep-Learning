@@ -1,8 +1,19 @@
-<div align="center">
+<p align="center">
+  <img
+    src="assets/project-banner.png"
+    alt="Pneumonia Detection Using Deep Learning"
+    width="100%"
+  >
+</p>
 
-<img src="assets/project_banner.png" width="100%" alt="Pneumonia Detection Using Deep Learning">
+<h1 align="center">
+  Pneumonia Detection Using Deep Learning
+</h1>
 
-</div>
+<p align="center">
+  Comparative Study of CNN Architectures
+  for Pneumonia Classification
+</p>
 
 # Pneumonia Detection Using Deep Learning
 
