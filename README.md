@@ -1,3 +1,9 @@
+<div align="center">
+
+<img src="assets/project_banner.png" width="100%" alt="Pneumonia Detection Using Deep Learning">
+
+</div>
+
 # Pneumonia Detection Using Deep Learning
 
 A comparative study of six convolutional neural network architectures for pneumonia classification from chest X-ray images using PyTorch.
