@@ -1,0 +1,22 @@
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.env
+.venv/
+venv/
+.DS_Store
+
+# Dataset stored externally
+dataset/
+
+# Training checkpoints
+models/*.pth
+models/*.pt
+
+# Latest checkpoints
+*_latest.pth
+*_latest.pt
+
+# Temporary files
+*.log
+*.tmp

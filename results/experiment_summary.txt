@@ -1,0 +1,15 @@
+Pneumonia Detection Project — Experiment Summary
+====================================================
+Dataset: Chest X-ray images
+Test images: 624 (234 NORMAL, 390 PNEUMONIA)
+Image size: 224 x 224
+
+              model  best_epoch  test_accuracy  test_precision  test_recall  test_f1  test_auc
+           ResNet18          38         0.8830          0.8578       0.9744   0.9124    0.9532
+  MobileNetV3-Small          36         0.8622          0.8393       0.9641   0.8974    0.9540
+    EfficientNet-B0          27         0.8750          0.8697       0.9410   0.9039    0.9363
+        DenseNet121          30         0.8446          0.8164       0.9692   0.8863    0.9428
+              VGG16          30         0.8574          0.8830       0.8897   0.8863    0.9314
+ResNet18 Fine-tuned           5         0.8446          0.8071       0.9872   0.8881    0.9573
+
+Research prototype only; not clinically validated.
