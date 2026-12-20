@@ -253,3 +253,8 @@ For dataset details, download instructions, preprocessing,
 and attribution, see:
 
 [Read Dataset Documentation](DATASET.md)
+
+
+## Model Checkpoints
+
+For model architectures, checkpoint information, performance results, and loading instructions, see [Model Documentation](MODELS.md).
