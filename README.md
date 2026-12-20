@@ -1,102 +1,230 @@
 # Pneumonia Detection Using Deep Learning
 
-## 1. Project Overview
+A comparative study of six convolutional neural network architectures for pneumonia classification from chest X-ray images using PyTorch.
 
-This project investigates pneumonia detection from chest X-ray images
-using deep learning and convolutional neural networks (CNNs).
+## Project Overview
 
-Multiple pretrained CNN architectures are trained and evaluated
-to compare their classification performance.
+Pneumonia is a respiratory infection that can cause serious health complications. This project investigates the application of deep learning and convolutional neural networks (CNNs) to classify chest X-ray images into two categories:
 
-## 2. Models Evaluated
-
-- ResNet18
-- MobileNetV3-Small
-- EfficientNet-B0
-- DenseNet121
-- VGG16
-
-## 3. Dataset
-
-Dataset: Chest X-Ray Images (Pneumonia)
-
-Source:
-https://www.kaggle.com/datasets/paultimothymooney/chest-xray-pneumonia
-
-The dataset contains two classes:
 - NORMAL
 - PNEUMONIA
 
-Download the dataset from Kaggle and place it inside:
+Six deep learning architectures were implemented, trained, and evaluated to compare their classification performance.
 
-dataset/chest_xray/
+## Models Evaluated
 
-Expected structure:
+The following pretrained CNN architectures were investigated:
 
-dataset/chest_xray/
-    train/
-        NORMAL/
-        PNEUMONIA/
-    test/
-        NORMAL/
-        PNEUMONIA/
-    val/
-        NORMAL/
-        PNEUMONIA/
+1. ResNet18
+2. MobileNetV3-Small
+3. EfficientNet-B0
+4. DenseNet121
+5. VGG16
+6. ResNet18 Fine-tuned
 
-Dataset attribution:
-Paul Mooney, Chest X-Ray Images (Pneumonia), Kaggle.
-See the original dataset page for licensing information.
+## Dataset
 
-Original research:
-Kermany et al. (2018).
-Identifying Medical Diagnoses and Treatable Diseases
-by Image-Based Deep Learning.
-Cell.
-https://doi.org/10.1016/j.cell.2018.02.010
+**Dataset:** Chest X-Ray Images (Pneumonia)
 
-## 4. Technologies
+**Source:** [Kaggle – Chest X-Ray Images (Pneumonia)](https://www.kaggle.com/datasets/paultimothymooney/chest-xray-pneumonia)
+
+**Total images:** 5,856
+
+**Classes:**
+- NORMAL
+- PNEUMONIA
+
+The dataset contains training, validation, and testing subsets.
+
+Please obtain the dataset from its original Kaggle source and follow its licensing and attribution requirements.
+
+### Dataset Directory Structure
+
+```text
+dataset/
+└── chest_xray/
+    ├── train/
+    │   ├── NORMAL/
+    │   └── PNEUMONIA/
+    ├── val/
+    │   ├── NORMAL/
+    │   └── PNEUMONIA/
+    └── test/
+        ├── NORMAL/
+        └── PNEUMONIA/
+```
+
+The dataset is not stored directly in this GitHub repository.
+
+## Technologies Used
 
 - Python
 - PyTorch
 - Torchvision
-- Scikit-learn
 - NumPy
+- Pandas
+- Scikit-learn
 - Matplotlib
 - Streamlit
+- Google Colab
 
-## 5. Repository Structure
+## Experimental Results
 
-- notebooks/: Training and experimentation
-- src/: Source code
-- models/: Model checkpoint storage
-- reports/: Research reports
-- results/: Evaluation results and visualizations
-- web_app/: Streamlit deployment application
+All six architectures were evaluated on the test dataset.
 
-## 6. Evaluation
+### Model Performance Comparison
 
-Evaluation results include:
-- Accuracy
-- Precision
-- Recall
-- F1-score
-- ROC-AUC
-- Confusion Matrix
+| Model | Accuracy | Precision | Recall | F1-score | AUC |
+|---|---:|---:|---:|---:|---:|
+| ResNet18 | 88.30% | 85.78% | 97.44% | 91.24% | 95.32% |
+| MobileNetV3-Small | 86.22% | 83.93% | 96.41% | 89.74% | 95.40% |
+| EfficientNet-B0 | 87.50% | 86.97% | 94.10% | 90.39% | 93.63% |
+| DenseNet121 | 84.46% | 81.64% | 96.92% | 88.63% | 94.28% |
+| VGG16 | 85.74% | 88.30% | 88.97% | 88.63% | 93.14% |
+| ResNet18 Fine-tuned | 84.46% | 80.71% | 98.72% | 88.81% | 95.73% |
 
-See results/ for experimental results.
+### Key Findings
 
-## 7. Installation
+- **Best Accuracy:** ResNet18 (88.30%).
+- **Best F1-score:** ResNet18 (91.24%).
+- **Best Precision:** VGG16 (88.30%).
+- **Best Recall:** ResNet18 Fine-tuned (98.72%).
+- **Best ROC-AUC:** ResNet18 Fine-tuned (95.73%).
 
-Install dependencies:
+ResNet18 achieved the strongest overall F1-score and accuracy, while fine-tuned ResNet18 demonstrated the highest recall and ROC-AUC.
 
+These results demonstrate that model selection depends on the evaluation metric and the intended application.
+
+## Results and Visualizations
+
+The repository includes experimental results and evaluation visualizations.
+
+### Confusion Matrices
+
+![Confusion Matrices](results/confusion_matrices.png)
+
+### ROC Curves
+
+![ROC Curves](results/roc_curves.png)
+
+### Experimental Results Files
+
+- `results/final_model_comparison.csv`
+- `results/test_results.csv`
+- `results/experiment_summary.txt`
+- `results/confusion_matrices.png`
+- `results/roc_curves.png`
+
+## Project Structure
+
+```text
+Pneumonia-Detection-Using-Deep-Learning/
+│
+├── notebooks/
+│   └── Pneumonia_Detection_using_five_Model.ipynb
+│
+├── reports/
+│   └── Comparative Analysis of CNN models
+│       for pneumonia detection.pdf
+│
+├── results/
+│   ├── final_model_comparison.csv
+│   ├── test_results.csv
+│   ├── experiment_summary.txt
+│   ├── confusion_matrices.png
+│   └── roc_curves.png
+│
+├── web_app/
+│   ├── app.py
+│   ├── model.py
+│   ├── requirements.txt
+│   └── resnet18_finetuned_best.pth
+│
+├── dataset/             # Download separately
+├── models/              # Training checkpoints excluded
+├── src/
+│
+├── README.md
+└── .gitignore
+```
+
+## Installation and Setup
+
+### 1. Clone the repository
+
+```bash
+git clone https://github.com/rahmani-aimaq/Pneumonia-Detection-Using-Deep-Learning.git
+```
+
+### 2. Navigate to the project directory
+
+```bash
+cd Pneumonia-Detection-Using-Deep-Learning
+```
+
+### 3. Create a virtual environment
+
+```bash
+python -m venv venv
+```
+
+Activate it:
+
+Windows:
+
+```bash
+venv\Scripts\activate
+```
+
+Linux/macOS:
+
+```bash
+source venv/bin/activate
+```
+
+### 4. Install dependencies
+
+```bash
 pip install -r web_app/requirements.txt
+```
 
-## 8. Run the Application
+### 5. Run the Streamlit application
 
+```bash
 streamlit run web_app/app.py
+```
 
-## 9. Disclaimer
+## Model Deployment
 
-This project is for educational and research purposes only.
-It is not a clinically validated diagnostic system.
+A trained ResNet18 fine-tuned checkpoint is included in the `web_app/` directory.
+
+The Streamlit application provides an interface for uploading chest X-ray images and viewing the model's classification output.
+
+## Research Report
+
+The comparative research report is available here:
+
+`reports/Comparative Analysis of CNN models for pneumonia detection.pdf`
+
+## Limitations
+
+- Performance depends on the quality and distribution of the dataset.
+- Evaluation on a single dataset does not establish generalization to other hospitals or populations.
+- The models have not been clinically validated.
+- Further external validation and prospective evaluation are required.
+
+## Disclaimer
+
+This project is intended strictly for educational and research purposes. It is not a medical diagnostic tool and must not be used as a substitute for professional medical assessment.
+
+## Author
+
+**Mohammad Hosain Rahmani**
+
+Computer Science | Artificial Intelligence | Deep Learning
+
+GitHub: [rahmani-aimaq](https://github.com/rahmani-aimaq)
+
+---
+
+*This project explores comparative deep learning approaches for automated pneumonia classification from chest X-ray images.*
