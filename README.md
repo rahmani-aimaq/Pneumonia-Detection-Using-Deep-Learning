@@ -245,3 +245,11 @@ GitHub: [rahmani-aimaq](https://github.com/rahmani-aimaq)
 ---
 
 *This project explores comparative deep learning approaches for automated pneumonia classification from chest X-ray images.*
+
+
+## Dataset Documentation
+
+For dataset details, download instructions, preprocessing,
+and attribution, see:
+
+[Read Dataset Documentation](DATASET.md)
