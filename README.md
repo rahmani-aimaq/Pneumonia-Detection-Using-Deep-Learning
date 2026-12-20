@@ -258,3 +258,12 @@ and attribution, see:
 ## Model Checkpoints
 
 For model architectures, checkpoint information, performance results, and loading instructions, see [Model Documentation](MODELS.md).
+
+
+## Download Trained Models
+
+Download all trained CNN model checkpoints:
+
+**[Google Drive – Download Model Checkpoints](https://drive.google.com/drive/folders/1xUNBbuCDSDm2wTm-x5D2OGFwv_A6HAFK?usp=sharing)**
+
+See [MODELS.md](MODELS.md) for checkpoint details and usage instructions.

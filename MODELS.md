@@ -92,3 +92,22 @@ The preferred model depends on the evaluation objective.
 
 These models are intended for educational and research purposes only.
 They are not clinically validated diagnostic systems.
+
+## Download Trained Model Checkpoints
+
+All trained model checkpoints are available through Google Drive.
+
+**[Download All Model Checkpoints](https://drive.google.com/drive/folders/1xUNBbuCDSDm2wTm-x5D2OGFwv_A6HAFK?usp=sharing)**
+
+The collection includes:
+
+- ResNet18
+- MobileNetV3-Small
+- EfficientNet-B0
+- DenseNet121
+- VGG16
+- ResNet18 Fine-tuned
+
+**Access:** Anyone with the link can view and download the files.
+
+Note: Download the appropriate checkpoint before running the corresponding model.
