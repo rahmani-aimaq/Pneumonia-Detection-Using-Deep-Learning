@@ -1,6 +1,6 @@
 <p align="center">
   <img
-    src="assets/project-banner.png"
+    src="../assets/project_banner.png"
     alt="Pneumonia Detection Using Deep Learning"
     width="100%"
   >
