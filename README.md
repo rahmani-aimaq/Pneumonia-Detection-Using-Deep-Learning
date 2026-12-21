@@ -278,3 +278,15 @@ See [MODELS.md](MODELS.md) for checkpoint details and usage instructions.
 ### Prediction Result
 
 ![Pneumonia Detection Prediction](screenshots/prediction_result.png)
+
+
+## Deep Learning Project Workflow
+
+```mermaid
+flowchart TD
+A["Chest X-Ray Dataset"] --> B["Image Preprocessing"]
+B --> C["Train Six CNN Models"]
+C --> D["Evaluate and Compare Models"]
+D --> E["Select Fine-Tuned ResNet18"]
+E --> F["Streamlit Web Application"]
+```
