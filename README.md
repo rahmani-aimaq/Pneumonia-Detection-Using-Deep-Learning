@@ -290,3 +290,14 @@ C --> D["Evaluate and Compare Models"]
 D --> E["Select Fine-Tuned ResNet18"]
 E --> F["Streamlit Web Application"]
 ```
+
+
+## 🚀 Live Demo
+
+Try the deployed Pneumonia Detection application:
+
+### [🌐 Open Pneumonia Detection Web App](https://pneumonia-detection-using-deep-learning-3cozsggffwpkzyccxtmsvv.streamlit.app/)
+
+Upload a chest X-ray image and explore the model's experimental NORMAL/PNEUMONIA predictions.
+
+**Note:** This application is a research prototype, not a medical diagnostic device.
