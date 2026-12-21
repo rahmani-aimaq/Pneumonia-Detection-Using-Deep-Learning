@@ -17,7 +17,7 @@
 
 # Pneumonia Detection Using Deep Learning
 
-A comparative study of six convolutional neural network architectures for pneumonia classification from chest X-ray images using PyTorch.
+A comparative study of five convolutional neural network architectures for pneumonia classification from chest X-ray images using PyTorch.
 
 ## Project Overview
 
@@ -26,7 +26,7 @@ Pneumonia is a respiratory infection that can cause serious health complications
 - NORMAL
 - PNEUMONIA
 
-Six deep learning architectures were implemented, trained, and evaluated to compare their classification performance.
+five deep learning architectures were implemented, trained, and evaluated to compare their classification performance.
 
 ## Models Evaluated
 
@@ -87,7 +87,7 @@ The dataset is not stored directly in this GitHub repository.
 
 ## Experimental Results
 
-All six architectures were evaluated on the test dataset.
+All five architectures were evaluated on the test dataset.
 
 ### Model Performance Comparison
 
@@ -285,7 +285,7 @@ See [MODELS.md](MODELS.md) for checkpoint details and usage instructions.
 ```mermaid
 flowchart TD
 A["Chest X-Ray Dataset"] --> B["Image Preprocessing"]
-B --> C["Train Six CNN Models"]
+B --> C["Train five CNN Models"]
 C --> D["Evaluate and Compare Models"]
 D --> E["Select Fine-Tuned ResNet18"]
 E --> F["Streamlit Web Application"]
