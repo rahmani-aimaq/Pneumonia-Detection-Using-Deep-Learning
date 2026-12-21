@@ -267,3 +267,14 @@ Download all trained CNN model checkpoints:
 **[Google Drive – Download Model Checkpoints](https://drive.google.com/drive/folders/1xUNBbuCDSDm2wTm-x5D2OGFwv_A6HAFK?usp=sharing)**
 
 See [MODELS.md](MODELS.md) for checkpoint details and usage instructions.
+
+
+## Application Screenshots
+
+### Application Home Page
+
+![Pneumonia Detection Home](screenshots/app_home.png)
+
+### Prediction Result
+
+![Pneumonia Detection Prediction](screenshots/prediction_result.png)
